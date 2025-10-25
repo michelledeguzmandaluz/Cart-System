@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+.h5{
+    @apply text-xs italic text-center font-mono md:m-20 md:rounded-2xl md:shadow-sm lg:flex lg:gap-5 xl:m-30 xl:rounded-2xl xl:shadow-sm xl:text-2xl
+}
+.p{
+    @apply text-xl text-center text-orange-600 font-bold md:m-20 md:rounded-2xl md:shadow-sm lg:flex lg:gap-5 xl:m-30 xl:rounded-2xl xl:shadow-sm 
+}
+.items{
+    @apply col-span-1 bg-orange-200  text-orange-800 p-5 rounded-sm text-center 
+}
