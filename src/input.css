@@ -1,5 +1,9 @@
 @import "tailwindcss";
 
+.main{
+    @apply p-5 grid grid-cols-2
+}
+
 .h5{
     @apply text-xs italic text-center font-mono md:m-20 md:rounded-2xl md:shadow-sm lg:flex lg:gap-5 xl:m-30 xl:rounded-2xl xl:shadow-sm xl:text-2xl
 }
@@ -9,3 +13,19 @@
 .items{
     @apply col-span-1 bg-orange-200  text-orange-800 p-5 rounded-sm text-center 
 }
+.body{
+    @apply bg-orange-100 font-[Segoe_UI]
+}
+.section{
+    @apply bg-orange-300 m-5 p-10 rounded-2xl shadow-md
+}
+.h1{
+    @apply text-3xl font-bold text-center mb-10
+}
+.article{
+    @apply grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6
+}
+.items{
+    @apply item bg-orange-100 p-3 rounded-xl text-center shadow cursor-pointer
+}
+

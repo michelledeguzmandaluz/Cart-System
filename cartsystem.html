@@ -1,88 +1,191 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Cart System</title>
-    <link rel="stylesheet" href="src/output.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cart System</title>
+  <link rel="stylesheet" href="src/output.css" />
+  <!--<style>
+    .added-effect {
+      outline: 4px solid #ed6ebd;
+      outline-offset: 4px;
+      transform: scale(1.1);
+      transition: all 0.3s ease;
+      box-shadow: 0 0 20px rgba(242, 64, 174, 0.5);
+    }
+  </style>-->
 </head>
-<body>
-    <main>
+<body class="body">
+
+  <main class="p-5 grid grid-cols-2" id="main">
+    <section class="section">
+      <h1 class="h1">🛍️ Products/Items</h1>
+    <article id="item-list" id="article" class="article" >
         
-        <section class="p-10 bg-orange-300 m-0 p-10 md:m-20 md:rounded-2xl md:shadow-sm lg:flex lg:gap-5">
-        <br>
-        <b><h1 class="mb-10 text-center">Cart System</h1>
-        <article class ="grid grid-cols-1 sm:grid-cols-1 gap-5 md:grid-cols-3 lg:grid-cols-4 bg-orange-100">
-            <div class="items">
-                New Balance 530
-                <p>Price: ₱700</p>
-                <img src="picture/nb530-removebg-preview.png" alt="">
-            </div>
+        <div class="item bg-orange-100 p-3 rounded-xl text-center shadow cursor-pointer" id="products" 
+            data-name="New Balance 530" data-price="700">
+          <h2 class="font-bold">New Balance 530</h2>
+            <p>₱700</p>
+              <img src="picture/nb530-removebg-preview.png" 
+                alt="New Balance 530" 
+                class="mx-auto transition-transform duration-300 hover:scale-110 w-24 sm:w-32 md:w-36 lg:w-40 xl:w-48 h-32 sm:h-40 md:h-44 lg:h-48 xl:h-56 mx-auto transition-transform duration-300 hover:scale-110">
+          </div>
 
-            <div class="items">
-                Long Sleeve Off Shouler
-                <p>Price: ₱400</p>
-                <img src="picture/longsleeveshirtsoffshouldertop-removebg-preview.png" class="" alt="">
+
+        <div class="item bg-orange-100 p-3 rounded-xl text-center shadow cursor-pointer"
+             data-name="Long Sleeve Off Shoulder" data-price="400">
+          <h2 class="font-bold">Long Sleeve Off Shoulder</h2>
+          <p>₱400</p>
+          <img src="picture/longsleeveshirtsoffshouldertop-removebg-preview.png" alt="Long Sleeve Off Shoulder"
+          class="mx-auto transition-transform duration-300 hover:scale-110 w-24 sm:w-32 md:w-36 lg:w-40 xl:w-48 h-32 sm:h-40 md:h-44 lg:h-48 xl:h-56 mx-auto transition-transform duration-300 hover:scale-110">
         </div>
-            </div>
 
-            <div class="items">
-                Short
-                <img src="picture/Short-removebg-preview.png" alt="">
-            </div>
+        <div class="item bg-orange-100 p-3 rounded-xl text-center shadow cursor-pointer"
+             data-name="Short" data-price="300">
+          <h2 class="font-bold">Short</h2>
+          <p>₱300</p>
+          <img src="picture/Short-removebg-preview.png" alt="Short" 
+          class="mx-auto transition-transform duration-300 hover:scale-110 w-24 sm:w-32 md:w-36 lg:w-40 xl:w-48 h-32 sm:h-40 md:h-44 lg:h-48 xl:h-56 mx-auto transition-transform duration-300 hover:scale-110">
+        </div>
 
-            <div class="items">
-                Sando
-                <img src="picture/sando.jpg" alt="">
-            </div>
+        <div class="item bg-orange-100 p-3 rounded-xl text-center shadow cursor-pointer"
+             data-name="Sando" data-price="250">
+          <h2 class="font-bold">Sando</h2>
+          <p>₱250</p>
+          <img src="picture/Sando-removebg-preview.png" alt="Sando" 
+          class="mx-auto transition-transform duration-300 hover:scale-110 w-24 sm:w-32 md:w-36 lg:w-40 xl:w-48 h-32 sm:h-40 md:h-44 lg:h-48 xl:h-56 mx-auto transition-transform duration-300 hover:scale-110">
+        </div>
 
-            <div class="items">
-                Sandals
-                <img src="picture/Sandals.webp" alt="">
-            </div>
+        <div class="item bg-orange-100 p-3 rounded-xl text-center shadow cursor-pointer"
+             data-name="Sandals" data-price="500">
+          <h2 class="font-bold">Sandals</h2>
+          <p>₱500</p>
+          <img src="picture/Sandals-removebg-preview.png" alt="Sandals"
+          class="mx-auto transition-transform duration-300 hover:scale-110 w-24 sm:w-32 md:w-36 lg:w-40 xl:w-48 h-32 sm:h-40 md:h-44 lg:h-48 xl:h-56 mx-auto transition-transform duration-300 hover:scale-110">
+        </div>
 
-            <div class="items">
-                Otwoo Lipstick
-                <img src="picture/otwoo.avif" alt="">
-            </div>
+        <div class="item bg-orange-100 p-3 rounded-xl text-center shadow cursor-pointer"
+             data-name="Otwoo Lipstick" data-price="250">
+          <h2 class="font-bold">Lipstick</h2>
+          <p>₱250</p>
+          <img src="picture/images-removebg-preview.png" alt="Lipstick"
+           class="mx-auto transition-transform duration-300 hover:scale-110 w-24 sm:w-32 md:w-36 lg:w-40 xl:w-48 h-32 sm:h-40 md:h-44 lg:h-48 xl:h-56 mx-auto transition-transform duration-300 hover:scale-110">
+        </div>
 
-            <div class="items">
-                Perfume
-                <img src="picture/In love With You Perfume.jpg" alt="">
-            </div>
+        <div class="item bg-orange-100 p-3 rounded-xl text-center shadow cursor-pointer"
+             data-name="Perfume" data-price="900">
+          <h2 class="font-bold">Perfume</h2>
+          <p>₱900</p>
+          <img src="picture/In_love_With_You_Perfume-removebg-preview.png" alt="Perfume" 
+          class="mx-auto transition-transform duration-300 hover:scale-110 w-24 sm:w-32 md:w-36 lg:w-40 xl:w-48 h-32 sm:h-40 md:h-44 lg:h-48 xl:h-56 mx-auto transition-transform duration-300 hover:scale-110">
+        </div>
 
-            <div class="items">
-                Canon Camera
-                <img src="picture/Canon Camera.png" alt="">
-            </div>
+        <div class="item bg-orange-100 p-3 rounded-xl text-center shadow cursor-pointer"
+             data-name="Canon Camera" data-price="20000">
+          <h2 class="font-bold">Canon Camera</h2>
+          <p>₱20,000</p>
+          <img src="picture/Canon Camera.png" alt="Canon Camera" 
+          class="mx-auto transition-transform duration-300 hover:scale-110 w-24 sm:w-32 md:w-36 lg:w-40 xl:w-48 h-32 sm:h-40 md:h-44 lg:h-48 xl:h-56 mx-auto transition-transform duration-300 hover:scale-110">
+        </div>
 
-            <div class="items">
-            Blk Blush On
-            <img src="picture/blk blush on.webp" alt="">
-            </div>
+        <div class="item bg-orange-100 p-3 rounded-xl text-center shadow cursor-pointer"
+             data-name="Blk Blush On" data-price="350">
+          <h2 class="font-bold">Blk Blush On</h2>
+          <p>₱350</p>
+          <img src="picture/blk blush on.webp" alt="Blk Blush On" 
+          class="mx-auto transition-transform duration-300 hover:scale-110 w-24 sm:w-32 md:w-36 lg:w-40 xl:w-48 h-32 sm:h-40 md:h-44 lg:h-48 xl:h-56 mx-auto transition-transform duration-300 hover:scale-110">
+        </div>
 
-            <div class="items">
-                Gucci Small Bag
-                <img src="picture/Gucci Small Bag.webp" alt="">
-            </div>
+        <div class="item bg-orange-100 p-3 rounded-xl text-center shadow cursor-pointer"
+             data-name="Gucci Small Bag" data-price="2500">
+          <h2 class="font-bold">Gucci Small Bag</h2>
+          <p>₱2,500</p>
+          <img src="picture/Gucci_Small_Bag-removebg-preview.png" alt="Gucci Small Bag" 
+          class="mx-auto transition-transform duration-300 hover:scale-110 w-24 sm:w-32 md:w-36 lg:w-40 xl:w-48 h-32 sm:h-40 md:h-44 lg:h-48 xl:h-56 mx-auto transition-transform duration-300 hover:scale-110">
+        </div>
 
-            <div class="items">
-                Casio Silver Watch
-                <img src="picture/Casio Silver Watch.jpg" alt="">
-            </div>
+        <div class="item bg-orange-100 p-3 rounded-xl text-center shadow cursor-pointer"
+             data-name="Casio Silver Watch" data-price="1000">
+          <h2 class="font-bold">Casio Silver Watch</h2>
+          <p>₱1,000</p>
+          <img src="picture/Casio_Silver_Watch-removebg-preview.png" alt="Casio Silver Watch" 
+          class="mx-auto transition-transform duration-300 hover:scale-110 w-24 sm:w-32 md:w-36 lg:w-40 xl:w-48 h-32 sm:h-40 md:h-44 lg:h-48 xl:h-56 mx-auto transition-transform duration-300 hover:scale-110">
+        </div>
 
-            <div class="items">
-                Necklace 
-                <img src="picture/Necklace.webp" alt="">
-            </div>
-        </article>
+        <div class="item bg-orange-100 p-3 rounded-xl text-center shadow cursor-pointer"
+             data-name="Necklace" data-price="800">
+          <h2 class="font-bold">Necklace</h2>
+          <p>₱800</p>
+          <img src="picture/Necklace-removebg-preview.png" alt="Necklace" 
+          class="mx-auto transition-transform duration-300 hover:scale-110 w-24 sm:w-32 md:w-36 lg:w-40 xl:w-48 h-32 sm:h-40 md:h-44 lg:h-48 xl:h-56 mx-auto transition-transform duration-300 hover:scale-110">
+        </div>
+      </article>
     </section>
-    <section class="bg-orange-300 m-20 p-10 md:rounded-2xl md:shadow-sm">
-        <h1 class="mb-10 text-center">Cart</h1>
-        <article class ="bg-orange-100">
-            
+
+    
+    <section class="bg-orange-300 m-5 p-10 rounded-2xl shadow-md" id="cart">
+      <h1 class="text-3xl font-bold text-center mb-10">🛒 Cart</h1>
+      <article id="cart" class="bg-orange-100 p-5 rounded-xl min-h-[100px]">
+        <p class="text-center text-gray-600" id="empty-cart-msg">Your cart is empty.</p>
+        <div id="cart-grid" class="grid grid-cols-1 sm:grid-cols-2 gap-4"></div>
+        <p class="text-right font-bold mt-5" id="cart-total">Total: ₱0</p>
+      </article>
     </section>
-            
-</main>
+  </main>
+
+  
+
+  
+
+  <!-- JavaScript
+  <script>
+    const cartGrid = document.getElementById('cart-grid');
+    const totalEl = document.getElementById('cart-total');
+    const emptyMsg = document.getElementById('empty-cart-msg');
+    let total = 0;
+
+    document.querySelectorAll('.item img').forEach(img => {
+      img.addEventListener('click', (e) => {
+        const parent = e.target.closest('.item');
+        const name = parent.dataset.name;
+        const price = parseInt(parent.dataset.price);
+
+        // Add glow animation effect
+        img.classList.add('added-effect');
+        setTimeout(() => img.classList.remove('added-effect'), 500);
+
+        // Create cart item card with remove button
+        const div = document.createElement('div');
+        div.className = "bg-white shadow rounded-xl p-3 flex flex-col items-center relative";
+        div.innerHTML = `
+          <h2 class="font-semibold text-center">${name}</h2>
+          <p class="text-gray-600">₱${price.toLocaleString()}</p>
+          <button class="mt-2 bg-red-400 hover:bg-red-500 text-white px-3 py-1 rounded-md text-sm remove-btn">🗑️ Remove</button>
+        `;
+
+        cartGrid.appendChild(div);
+
+        // Update total
+        total += price;
+        totalEl.textContent = `Total: ₱${total.toLocaleString()}`;
+        emptyMsg.style.display = 'none';
+
+        // Remove button functionality
+        const removeBtn = div.querySelector('.remove-btn');
+        removeBtn.addEventListener('click', () => {
+          div.remove();
+          total -= price;
+          totalEl.textContent = `Total: ₱${total.toLocaleString()}`;
+
+          // Show "empty" message if cart is cleared
+          if (cartGrid.children.length === 0) {
+            emptyMsg.style.display = 'block';
+          }
+        });
+      });
+    });
+  </script> -->
+  <script src="process.js"></script>
+
 </body>
 </html>
